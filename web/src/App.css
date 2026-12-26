@@ -1,0 +1,57 @@
+.container {
+  max-width: 640px;
+  margin: 40px auto;
+  font-family: sans-serif;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.meta-text {
+  font-size: 12px;
+  color: #666;
+}
+
+.issue-button {
+  padding: 8px 16px;
+}
+
+.status-text {
+  margin-top: 12px;
+  font-size: 13px;
+}
+
+.section-title {
+  margin-top: 24px;
+}
+
+.ticket-list {
+  display: grid;
+  gap: 12px;
+}
+
+.ticket-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.ticket-title {
+  font-weight: bold;
+}
+
+.ticket-id {
+  font-size: 12px;
+  color: #666;
+  margin: 4px 0;
+  word-break: break-all;
+}
+
+.ticket-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
