@@ -6,6 +6,7 @@ import {
 } from "@mysten/dapp-kit-react";
 import { ConnectButton } from "@mysten/dapp-kit-react/ui";
 import { Transaction } from "@mysten/sui/transactions";
+import "./App.css";
 
 const PACKAGE_ID = import.meta.env.VITE_PACKAGE_ID;
 const ADMIN_CAP_ID = import.meta.env.VITE_ADMIN_CAP_ID;
